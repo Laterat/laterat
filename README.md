@@ -72,7 +72,7 @@ I enjoy working across the stack, from designing interfaces to developing backen
 
 <!-- ==================== GITHUB ANALYTICS ==================== -->
 
-## `04 / GitHub analytics`
+## `03 / GitHub analytics`
 
 <p align="center">
   <img src="assets/stats.svg" height="165" alt="GitHub statistics"/>
@@ -88,7 +88,7 @@ I enjoy working across the stack, from designing interfaces to developing backen
 
 <!-- ==================== CONNECT ==================== -->
 
-## `05 / Let's connect`
+## `04 / Let's connect`
 
 I'm interested in connecting with developers, collaborating on meaningful projects, and exploring internship opportunities.
 
